@@ -44,6 +44,12 @@ window.DATOS = {
       url: "https://www.facebook.com/profile.php?id=61596948027834",
       icono: "👍", color: "#4a8bff", categoria: "Comunidad"
     },
+	{
+		nombre: "YouTube",
+      texto: "Mis directos en YouTube.",
+      url: "https://www.youtube.com/@vidiwill1738",
+      icono: "📽️", color: "#C21D02", categoria: "Directos"
+	},
     {
       nombre: "Twitch",
       texto: "Mis directos en Twitch.",
@@ -66,7 +72,7 @@ window.DATOS = {
       nombre: "TikTok",
       texto: "Clips cortos y momentos del canal.",
       url: "https://www.tiktok.com/@vidiwill17?lang=es-419",
-      icono: "🎵", color: "#ff3d81", categoria: "Directos"
+      icono: "🎵", color: "#F5E4E4", categoria: "Directos"
     }
     // Para añadir YouTube: pon una coma después de la llave de TikTok,
     // copia el bloque de abajo (sin las dos barras del inicio) y pon tu enlace:
